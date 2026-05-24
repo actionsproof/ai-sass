@@ -1,0 +1,6 @@
+{
+  "name": "Masidy AI Platform",
+  "description": "An interactive, feature-rich developer workspace and multi-agent hub simulating an AI coding companion with responsive screens, a live editable workspace, drag-to-resize layouts, and real-time settings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
